@@ -4,7 +4,7 @@ Juego de cartas sobrenatural para móvil: duelo por turnos contra el
 Señor de las Sombras con 40 leyendas como Drácula, La Llorona, los
 zombies, Krampus, Fenrir, Lucifer o Cthulhu.
 
-Autor: **tony_00K** ([@tony-00k](https://github.com/tony-00k) en GitHub).
+Autor: **Antonio Sánchez Arocas** ([@tony-00k](https://github.com/tony-00k) en GitHub).
 
 ## Cómo jugar
 
@@ -26,12 +26,13 @@ Autor: **tony_00K** ([@tony-00k](https://github.com/tony-00k) en GitHub).
   música tenebrosa que se puede quitar, tutorial saltable al entrar en
   la primera partida, perfil con nombre y foto, e **Historial** con
   partidas jugadas, ganadas, perdidas y empatadas y el detalle de cada
-  partida.
+  partida. Al entrar por primera vez, el nombre de usuario por defecto
+  es «username» y se puede cambiar en el perfil.
 
 ## Cómo instalar el APK (Android)
 
 1. Entra en la pestaña **Releases** de este repositorio y descarga el
-   APK más reciente, por ejemplo `ReinoDeLasSombras-v1.6.apk`.
+   APK más reciente, por ejemplo `ReinoDeLasSombras-v1.7.apk`.
 2. Ábrelo en el móvil y toca **Instalar**. Como no viene de Google
    Play, Android puede mostrar el aviso de Play Protect: toca
    **«Instalar de todas formas»** (no «Entendido», que cancela).
@@ -70,14 +71,14 @@ estar nunca en el repositorio.
 
 ## Licencia
 
-© 2026 tony_00K. Este juego se distribuye bajo la licencia
+© 2026 Antonio Sánchez Arocas. Este juego se distribuye bajo la licencia
 **Creative Commons Atribución-NoComercial-CompartirIgual 4.0
 Internacional (CC BY-NC-SA 4.0)**: puedes copiarlo, compartirlo y
-adaptarlo gratis, citando a tony_00K como autor, sin fines comerciales
+adaptarlo gratis, citando a Antonio Sánchez Arocas como autor, sin fines comerciales
 y compartiendo cualquier versión derivada con esta misma licencia.
 Ver [LICENSE.txt](LICENSE.txt).
 
-Créditos: juego, cartas y reglas de tony_00K; ilustraciones generadas
+Créditos: juego, cartas y reglas de Antonio Sánchez Arocas; ilustraciones generadas
 para este juego; música y efectos generados dentro del propio juego;
 fuentes Cinzel y Alegreya Sans bajo licencia SIL Open Font License 1.1.
 Las leyendas y criaturas del folclore pertenecen a la tradición

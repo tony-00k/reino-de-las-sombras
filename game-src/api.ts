@@ -54,12 +54,14 @@ interface StoredState {
   matches: MatchRecord[];
   nextMatchId: number;
   usernameMigratedToTony00K?: boolean;
+  nameMigratedToAntonioSanchezArocas?: boolean;
+  nameMigratedToAntonioSanchezArocasV2?: boolean;
 }
 
 const STORAGE_KEY = "reino-de-las-sombras-v1";
 
 const DEFAULT_PROFILE: Profile = {
-  name: "tony_00K",
+  name: "username",
   avatarKind: "card",
   avatarCardId: "hombre-lobo",
   avatarUrl: null,
@@ -136,8 +138,10 @@ function loadState(): StoredState {
     matches: [],
     nextMatchId: 1,
     usernameMigratedToTony00K: true,
+    nameMigratedToAntonioSanchezArocas: true,
+    nameMigratedToAntonioSanchezArocasV2: true,
   };
-  let needsUsernameMigration = false;
+  let needsNameMigration = false;
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
     if (raw) {
@@ -148,11 +152,23 @@ function loadState(): StoredState {
             .filter((m): m is MatchRecord => m !== null)
         : [];
       const profile = sanitizeProfile(parsed.profile);
-      needsUsernameMigration = parsed.usernameMigratedToTony00K !== true;
-      if (needsUsernameMigration) {
-        // Actualización v1.5: solo cambia el nombre una vez. La foto,
-        // la dificultad, el récord y el historial quedan como estaban.
-        profile.name = "tony_00K";
+      const needsUsernameMigration =
+        parsed.usernameMigratedToTony00K !== true;
+      needsNameMigration =
+        parsed.nameMigratedToAntonioSanchezArocasV2 !== true;
+      const legacyName = profile.name.trim().toLowerCase();
+      if (
+        needsNameMigration &&
+        (needsUsernameMigration ||
+          legacyName === "tony_00k" ||
+          legacyName === "toni")
+      ) {
+        // Actualización v1.7: el nombre pasa una sola vez a
+        // Antonio Sánchez Arocas. La foto/avatar, la dificultad,
+        // el récord y el historial quedan como estaban. Quien
+        // entra por primera vez sigue viendo «username», y un
+        // nombre editado a mano no se sobrescribe.
+        profile.name = "Antonio Sánchez Arocas";
       }
       state = {
         profile,
@@ -163,13 +179,15 @@ function loadState(): StoredState {
           ...matches.map((m) => m.id + 1),
         ),
         usernameMigratedToTony00K: true,
+        nameMigratedToAntonioSanchezArocas: true,
+    nameMigratedToAntonioSanchezArocasV2: true,
       };
     }
   } catch {
     // Guardado ilegible: se empieza de cero, sin romper el juego.
   }
   memoryState = state;
-  if (needsUsernameMigration) persist(state);
+  if (needsNameMigration) persist(state);
   return state;
 }
 
@@ -275,6 +293,8 @@ export const api = {
       matches: [...state.matches, match],
       nextMatchId: state.nextMatchId + 1,
       usernameMigratedToTony00K: true,
+      nameMigratedToAntonioSanchezArocas: true,
+    nameMigratedToAntonioSanchezArocasV2: true,
     });
     return { ...profile };
   },

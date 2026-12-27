@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila ReinoDeLasSombras-v1.6.apk sin Gradle: aapt2 + javac + d8 +
+# Compila ReinoDeLasSombras-v1.7.apk sin Gradle: aapt2 + javac + d8 +
 # zipalign + apksigner. Reutiliza la toolchain ya descargada para el
 # APK del juego de MMA (solo lectura; no toca su firma ni archivos).
 # El juego completo va en .src/game/ (index.html + assets) con
@@ -16,7 +16,7 @@ export PATH="$JAVA_HOME/bin:$PATH"
 BT="$ANDROID_SDK_ROOT/build-tools/34.0.0"
 ANDROID_JAR="$ANDROID_SDK_ROOT/platforms/android-34/android.jar"
 BUILD="$SRC_DIR/build"
-OUT_APK="$PROJECT_DIR/ReinoDeLasSombras-v1.6.apk"
+OUT_APK="$PROJECT_DIR/ReinoDeLasSombras-v1.7.apk"
 KEYSTORE="$SRC_DIR/reino-de-las-sombras.keystore"
 KS_PASS="${KS_PASS:?Define KS_PASS con la contraseña de tu clave de firma}"
 

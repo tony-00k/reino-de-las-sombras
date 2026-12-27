@@ -1,7 +1,7 @@
 // Comprobador de actualizaciones desde GitHub.
 //
 // Al abrir el menú, el juego pregunta a la API pública de GitHub cuál es
-// la última versión publicada en el repositorio de tony_00K
+// la última versión publicada en el repositorio de Antonio Sánchez Arocas
 // (tony-00k/reino-de-las-sombras, pestaña Releases). Si esa versión es
 // más nueva que la instalada (APP_VERSION), el menú muestra un aviso con
 // un botón para descargar el APK nuevo e instalarlo encima, sin perder
@@ -13,7 +13,7 @@
 // APK adjunto, para que los dispositivos con la versión anterior vean
 // el aviso y los que ya la tengan no lo vean.
 
-export const APP_VERSION = "1.6";
+export const APP_VERSION = "1.7";
 
 const LATEST_RELEASE_URL =
   "https://api.github.com/repos/tony-00k/reino-de-las-sombras/releases/latest";

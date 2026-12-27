@@ -34,8 +34,12 @@ import {
 type Profile = ApiResponse<typeof api, "getProfile">;
 type Screen = "menu" | "como" | "coleccion" | "historial" | "creditos" | "perfil" | "game";
 
+/* Perfil de quien entra por primera vez, sin nada guardado todavía: el
+   nombre de usuario pone «username» hasta que lo cambie en su perfil.
+   En cuanto carga el perfil guardado, manda ese (el de Antonio Sánchez Arocas sigue
+   siendo Antonio Sánchez Arocas). */
 const DEFAULT_PROFILE: Profile = {
-  name: "tony_00K",
+  name: "username",
   avatarKind: "card",
   avatarCardId: "hombre-lobo",
   avatarUrl: null,
@@ -482,7 +486,7 @@ function MenuScreen({
       </div>
       <p className="menu-note">40 leyendas te esperan: Drácula, La Llorona, zombies, Cthulhu…</p>
       <p className="menu-copy">
-        © 2026 tony_00K · Licencia CC BY-NC-SA 4.0 · v{APP_VERSION}
+        © 2026 Antonio Sánchez Arocas · Licencia CC BY-NC-SA 4.0 · v{APP_VERSION}
       </p>
     </section>
   );
@@ -611,7 +615,7 @@ function ComoScreen({ profile, onBack }: { profile: Profile; onBack: () => void 
 }
 
 // ── Créditos y licencia ─────────────────────────────────────────────────────
-// El juego es de tony_00K y se comparte con licencia libre Creative Commons
+// El juego es de Antonio Sánchez Arocas y se comparte con licencia libre Creative Commons
 // BY-NC-SA 4.0: copiarlo y modificarlo gratis, citando al autor, sin
 // venderlo y compartiendo las versiones nuevas con la misma licencia.
 // Así queda preparado por si algún día se sube a alguna plataforma.
@@ -623,9 +627,9 @@ function CreditosScreen({ onBack }: { onBack: () => void }) {
       <div className="scroll">
         <div className="panel creditos-panel">
           <p className="creditos-title">REINO DE LAS SOMBRAS</p>
-          <p className="creditos-copy">© 2026 tony_00K</p>
+          <p className="creditos-copy">© 2026 Antonio Sánchez Arocas</p>
           <p>
-            Juego de cartas creado por <b>tony_00K</b>: la idea, las 40 leyendas, sus
+            Juego de cartas creado por <b>Antonio Sánchez Arocas</b>: la idea, las 40 leyendas, sus
             habilidades y las reglas son suyas. La programación y las ilustraciones se
             hicieron con ayuda de <b>Muse</b>, la inteligencia artificial de Meta,
             siguiendo sus indicaciones.
@@ -652,7 +656,7 @@ function CreditosScreen({ onBack }: { onBack: () => void }) {
           <p>Siempre que cumplas estas condiciones:</p>
           <ul>
             <li>
-              <b>Citar a tony_00K</b> como autor del juego, enlazar a esta licencia e indicar
+              <b>Citar a Antonio Sánchez Arocas</b> como autor del juego, enlazar a esta licencia e indicar
               si has hecho cambios.
             </li>
             <li>
@@ -680,7 +684,7 @@ function CreditosScreen({ onBack }: { onBack: () => void }) {
           <p>
             Si algún día se sube a una plataforma, hay que mantener esta pantalla de
             créditos y recordar que con esta licencia no se puede cobrar por el juego.
-            Para venderlo o usarlo con fines comerciales haría falta el permiso de tony_00K.
+            Para venderlo o usarlo con fines comerciales haría falta el permiso de Antonio Sánchez Arocas.
           </p>
 
           <h3>Ilustraciones</h3>

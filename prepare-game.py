@@ -104,7 +104,7 @@ def main() -> None:
         text = update_ts.read_text(encoding="utf-8")
         text, count = _re.subn(
             r'(APP_VERSION\s*=\s*")[^"]+(")',
-            r"\g<1>1.6\g<2>",
+            r"\g<1>1.7\g<2>",
             text,
             count=1,
         )

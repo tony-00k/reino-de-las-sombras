@@ -1,12 +1,12 @@
 Reino de las Sombras
-© 2026 tony_00K
+© 2026 Antonio Sánchez Arocas
 
 Este juego se distribuye bajo la licencia Creative Commons
 Atribución-NoComercial-CompartirIgual 4.0 Internacional
 (CC BY-NC-SA 4.0).
 
 Puedes copiarlo, compartirlo y adaptarlo gratis, siempre que:
-- des crédito a tony_00K como autor,
+- des crédito a Antonio Sánchez Arocas como autor,
 - no lo uses con fines comerciales, y
 - compartas cualquier versión derivada con esta misma licencia.
 
@@ -14,7 +14,7 @@ Texto completo de la licencia:
 https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es
 
 Créditos
-- Juego, cartas y reglas: tony_00K.
+- Juego, cartas y reglas: Antonio Sánchez Arocas.
 - Ilustraciones de las cartas: generadas para este juego.
 - Música y efectos: generados dentro del propio juego, sin archivos externos.
 - Fuentes: Cinzel y Alegreya Sans, bajo licencia SIL Open Font License 1.1.
