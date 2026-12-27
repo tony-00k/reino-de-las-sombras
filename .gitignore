@@ -1,0 +1,25 @@
+# Clave de firma y secretos: nunca al repositorio.
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+*secret*
+*password*
+.ks-pass
+
+# Compilados y salidas locales.
+build/
+game/
+game-src/node_modules/
+node_modules/
+*.apk
+*.aab
+*.class
+*.dex
+
+# Metadatos locales de sincronización.
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
